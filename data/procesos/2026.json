@@ -1,7 +1,7 @@
 {
   "anio": "2026",
   "last_updated": "2026-12-01",
-  "total": 6453,
+  "total": 6455,
   "procesos": {
     "ocds-03ad3f-483383-1": {
       "ocid": "ocds-03ad3f-483383-1",
@@ -20616,7 +20616,7 @@
       "nombre_licitacion": "ADQUISICIÓN DE ARTES GRÁFICAS PARA LA MUNICIPALIDAD DE ENCARNACIÓN - CONTRATO ABIERTO",
       "convocante": "Municipalidad de Encarnación",
       "estado": "Adjudicada",
-      "categoria": "Bienes - Servicios Editoriales  de Diseño, Graficos y de Bellas Artes",
+      "categoria": "Bienes - Materiales y Productos de Papel",
       "fecha_publicacion": "2026-02-26",
       "fecha_apertura_ofertas": "2026-03-23",
       "modalidad": "Menor cuantía nacional",
@@ -20627,9 +20627,10 @@
       "award_ids": [
         "1f1337ff-4307-6fba-8a90-4fa0d0736cd6"
       ],
-      "fecha_apertura_real": "2026-03-23",
-      "monto_adjudicado": 100000000,
       "enriquecido": true,
+      "monto_adjudicado": 100000000,
+      "monto_adjudicado_gs": 100000000,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 100000000,
       "proveedores_montos": [
         {
@@ -20638,8 +20639,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 100000000,
-      "monto_adjudicado_usd": 0
+      "fecha_apertura_real": "2026-03-23"
     },
     "ocds-03ad3f-480122-1": {
       "ocid": "ocds-03ad3f-480122-1",
@@ -26110,10 +26110,10 @@
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f08fd0f-dace-6c16-88c3-a9877e5c0419.html",
       "award_ids": [
         "1f1a16fe-27a1-6dea-b83f-b947e57264fd",
-        "1f1a2534-c292-6a86-a3d4-e5cd6a261dbb",
-        "1f1a2d62-f52f-6b7a-8951-6b1cce8e4389",
         "1f1a2dac-4f37-6584-8ebd-c7be1bc9c8d4",
-        "1f1a2e01-09d6-6fa8-96d4-071a7f4d549e"
+        "1f1a2e01-09d6-6fa8-96d4-071a7f4d549e",
+        "1f1a2d62-f52f-6b7a-8951-6b1cce8e4389",
+        "1f1a2534-c292-6a86-a3d4-e5cd6a261dbb"
       ],
       "enriquecido": true,
       "monto_adjudicado": null,
@@ -32886,7 +32886,7 @@
       "nombre_licitacion": "Contratación de Servicio de Mantenimiento y Reparación de la Aeronave C-212 MAT FAP 2035 HSI de un motor TPE 331-12JR-701C, S/N° P-103067",
       "convocante": "Comando de la Fuerza Aerea Uoc 4 / Ministerio de Defensa Nacional",
       "estado": "Adjudicada",
-      "categoria": "Servicios - Servicios de Produccion, Fabricacion Industrial y Mantenimientos de maquinarias",
+      "categoria": "Servicios - Servicios de Gestion Profesionales de Empresa y Administrativos",
       "fecha_publicacion": "2026-04-07",
       "fecha_apertura_ofertas": "2026-05-26",
       "modalidad": "Licitación pública internacional",
@@ -43640,8 +43640,8 @@
       "fecha_publicacion": "2026-03-17",
       "fecha_apertura_ofertas": "2026-05-27",
       "modalidad": "Licitación Pública Nacional",
-      "cantidad_adjudicaciones": 27,
-      "cantidad_contratos": 27,
+      "cantidad_adjudicaciones": 33,
+      "cantidad_contratos": 33,
       "proveedores_adjudicados": "Carsuplay SA, M RODAMIENTOS S.R.L, Migdonio Gaona Gimenez , PLUSCAR SA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/472130-adquisicion-rodamientos-accesorios-fabrica-vallemi-cip-villeta.html",
       "award_ids": [
@@ -43671,7 +43671,13 @@
         "1339-2026-126",
         "1339-2026-145",
         "1339-2026-147",
-        "1339-2026-165"
+        "1339-2026-165",
+        "1339-2026-125",
+        "1339-2026-146",
+        "1339-2026-158",
+        "1339-2026-159",
+        "1339-2026-164",
+        "1339-2026-163"
       ],
       "enriquecido": true,
       "monto_adjudicado": null,
@@ -51603,9 +51609,10 @@
       "award_ids": [
         "1f133690-a384-6188-9613-9f6f5578d51e"
       ],
-      "fecha_apertura_real": "2026-03-13",
-      "monto_adjudicado": 250000000,
       "enriquecido": true,
+      "monto_adjudicado": 250000000,
+      "monto_adjudicado_gs": 250000000,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 250000000,
       "proveedores_montos": [
         {
@@ -51614,8 +51621,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 250000000,
-      "monto_adjudicado_usd": 0
+      "fecha_apertura_real": "2026-03-13"
     },
     "ocds-03ad3f-483682-1": {
       "ocid": "ocds-03ad3f-483682-1",
@@ -76766,9 +76772,9 @@
       "nombre_licitacion": "SERVICIO DE CONTACT CENTER",
       "convocante": "Empresa de Servicios Sanitarios del Paraguay (ESSAP)",
       "estado": "En Convocatoria (Abierta)",
-      "categoria": "Servicios - Servicios Publicos y Servicios Relacionados con el Sector Publico",
+      "categoria": "Servicios - Servicios basados en ingenieria investigacion y tecnologia",
       "fecha_publicacion": "2026-08-10",
-      "fecha_apertura_ofertas": "2026-12-04",
+      "fecha_apertura_ofertas": "2026-12-11",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 0,
       "cantidad_contratos": 0,
@@ -78708,7 +78714,7 @@
       "fecha_apertura_ofertas": "2026-11-05",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "STARK TECNOLOGIA S.A ",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f147a69-08a9-603c-8269-7583ebfa3368.html",
       "award_ids": [
@@ -84227,12 +84233,12 @@
       "award_ids": [
         "1f1df0a6-b5ed-65ba-b32f-a1114a58c6a2",
         "1f1df0a8-fd15-6f44-819f-4f6601bfb855",
-        "1f1df0ad-d955-64f6-84bf-3bdb00c8c130",
         "1f1df0ac-cb7b-6fb6-874a-13556c1799fb",
-        "1f1df0aa-6580-684e-9629-333009116149",
         "1f1df0c8-617d-66a2-831b-5f59421a632d",
+        "1f1df0aa-6580-684e-9629-333009116149",
         "1f1df0ab-8f81-6dea-bf40-a36f4bf81413",
-        "1f1df0a7-edc8-6ca4-9566-837b480cc1db"
+        "1f1df0a7-edc8-6ca4-9566-837b480cc1db",
+        "1f1df0ad-d955-64f6-84bf-3bdb00c8c130"
       ],
       "enriquecido": true,
       "monto_adjudicado": null,
@@ -86021,7 +86027,7 @@
       "fecha_apertura_ofertas": "2026-10-28",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "Claudia Giménez",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f143da7-be8b-6ed0-9c49-5b3afa9678c7.html",
       "award_ids": [
@@ -86575,14 +86581,14 @@
       "fecha_apertura_ofertas": "2026-08-24",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 4,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 4,
       "proveedores_adjudicados": "EDGAR BERNARDINO RODRIGUEZ BARRIOS, GEORGINA INES ISSEL , SALOTEX S.R.L., UNIMER S.A.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f15f3dc-a9d7-62d6-8bd5-4b9fb6163948.html",
       "award_ids": [
-        "1f1d4633-5193-661e-ae99-47a412dee3a2",
-        "1f1d462a-614f-65b6-9127-2f293d91eb8b",
         "1f1d461f-c2c6-61ba-9dca-dd8b1114825d",
-        "1f1d460c-8e6a-6f96-aeec-e1b3ba834ecc"
+        "1f1d462a-614f-65b6-9127-2f293d91eb8b",
+        "1f1d460c-8e6a-6f96-aeec-e1b3ba834ecc",
+        "1f1d4633-5193-661e-ae99-47a412dee3a2"
       ],
       "enriquecido": true,
       "monto_adjudicado": null,
@@ -97257,10 +97263,10 @@
       "tender_id_completo": "1f163681-de6b-6d16-8925-3fde312b09f4",
       "nombre_licitacion": "Lp2026-26 Adquisición de Transformadores de Distribución",
       "convocante": "Administración Nacional de Electricidad (ANDE)",
-      "estado": "Suspendida",
+      "estado": "En Convocatoria (Abierta)",
       "categoria": "Bienes - Suministros componentes y accesorios electricos y de iluminacion",
       "fecha_publicacion": "2026-08-28",
-      "fecha_apertura_ofertas": "2026-11-09",
+      "fecha_apertura_ofertas": "2026-12-14",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 0,
       "cantidad_contratos": 0,
@@ -121947,7 +121953,7 @@
       "fecha_apertura_ofertas": "2026-10-02",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "TELEFONICA CELULAR DEL PARAGUAY SAE (TELECEL SAE)",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1709c2-e22b-6b80-862f-ff32635d67d6.html",
       "award_ids": [
@@ -123460,7 +123466,7 @@
       "fecha_apertura_ofertas": "2026-09-29",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "NETWORKERS S.R.L. ",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f19a5fe-6a0b-6df0-b536-0b36fc8dd17c.html",
       "award_ids": [
@@ -125883,15 +125889,15 @@
       "fecha_apertura_ofertas": "2026-10-08",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 5,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 5,
       "proveedores_adjudicados": "Emprendimientos del Sur S.A., OLAM SRL, ONE S.A. , SOFTSHOP SA, TECNOLOGIA EN ELECTRONICA E INFORMATICA SA (T.E.I.S.A.)",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1553a2-a16b-62e4-9f95-67209d2efa76.html",
       "award_ids": [
-        "1f1dd22c-0bfb-68a6-a346-ef27a49f3ceb",
-        "1f1dd236-6718-650e-a8dd-19bcc06423d9",
         "1f1dd249-b9e3-6528-90e9-512cdcf1f64f",
         "1f1dd24d-05f8-6762-b66e-c7f44deb069f",
-        "1f1dd259-ac29-6e04-b077-698cb22dbf73"
+        "1f1dd259-ac29-6e04-b077-698cb22dbf73",
+        "1f1dd236-6718-650e-a8dd-19bcc06423d9",
+        "1f1dd22c-0bfb-68a6-a346-ef27a49f3ceb"
       ],
       "enriquecido": true,
       "monto_adjudicado": null,
@@ -126959,8 +126965,8 @@
       "proveedores_adjudicados": "Juan Victor Silva Bogado, Michel Denis Has Baez, OFFICE COMPU SA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f197da9-0700-6e36-9887-1740edde14b5.html",
       "award_ids": [
-        "1f1d84db-5d92-644c-9969-03cd4cde90a5",
         "1f1d8544-a948-6922-be15-b7f9e43d7a91",
+        "1f1d84db-5d92-644c-9969-03cd4cde90a5",
         "1f1d8551-b480-6cec-9d67-0f7d17213b5a"
       ],
       "enriquecido": true,
@@ -129037,7 +129043,7 @@
       "fecha_apertura_ofertas": "2026-10-09",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 2,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 2,
       "proveedores_adjudicados": "NERI JAVIER CABALLERO PAEZ, OSVALDO NOEL BENITEZ ACOSTA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f15aa24-434e-6732-9388-f7a6d099fd84.html",
       "award_ids": [
@@ -129938,9 +129944,9 @@
       "proveedores_adjudicados": "BIOTENG S.A., EUROQUIMICA S.A., VICENTE SCAVONE & CIA. S.A.E",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f14ebba-24f7-6bc2-9716-e13578201460.html",
       "award_ids": [
+        "1f1e416f-8c4a-6afe-823d-9994352e38d0",
         "1f1e4171-172e-61e2-8585-6951a3942722",
-        "1f1e4160-646d-6a18-b3ae-03af193db9f8",
-        "1f1e416f-8c4a-6afe-823d-9994352e38d0"
+        "1f1e4160-646d-6a18-b3ae-03af193db9f8"
       ],
       "enriquecido": true,
       "monto_adjudicado": null,
@@ -133701,7 +133707,7 @@
       "fecha_apertura_ofertas": "2026-10-09",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 2,
-      "cantidad_contratos": 1,
+      "cantidad_contratos": 2,
       "proveedores_adjudicados": "FENIX S.A. DE SEGUROS Y REASEGUROS, LA INDEPENDENCIA DE SEGUROS SOCIEDAD ANONIMA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f195755-eaef-6a2c-b6a2-f590fecf241f.html",
       "award_ids": [
@@ -134428,13 +134434,13 @@
       "fecha_apertura_ofertas": "2026-10-26",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 3,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 2,
       "proveedores_adjudicados": "3 V - INGENIERIA S.A., Emprendimientos Tauro S.A.C.I.E, J2A INGENIERIA S.R.L.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f168c46-7623-61f8-af33-4997776af866.html",
       "award_ids": [
         "1f1dc434-3eda-64da-94a6-b92be603fc6a",
-        "1f1dc620-a166-6142-a7de-f14aa5e8e519",
-        "1f1dc6b0-ee94-6f00-8f50-27e30da19c94"
+        "1f1dc6b0-ee94-6f00-8f50-27e30da19c94",
+        "1f1dc620-a166-6142-a7de-f14aa5e8e519"
       ],
       "enriquecido": true,
       "monto_adjudicado": null,
@@ -134506,7 +134512,7 @@
       "fecha_apertura_ofertas": "2026-10-08",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 2,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 2,
       "proveedores_adjudicados": "EDICIONES TECNICAS PARAGUAYAS S.R.L., EDITORIAL OCCIDENTE SRL",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1ade08-6222-61b4-9d6a-c5a8e1c1708f.html",
       "award_ids": [
@@ -136007,7 +136013,7 @@
       "nombre_licitacion": "ADQUISICION Y PUESTA EN MARCHA DE ESCALERAS MECANICAS PARA EL AISP",
       "convocante": "Dirección Nacional de Aeronáutica Civil (DINAC)",
       "estado": "Adjudicada",
-      "categoria": "Bienes - Vehiculos Comerciales, Militares y Particulares - Accesorios y Componentes",
+      "categoria": "Bienes - Servicios de Construccion y Mantenimiento",
       "fecha_publicacion": "2026-09-24",
       "fecha_apertura_ofertas": "2026-11-05",
       "modalidad": "Licitación Pública Nacional",
@@ -136750,7 +136756,7 @@
       "fecha_apertura_ofertas": "2026-10-23",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "PROMEC SRL",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1ab838-2b6f-6b44-a6b2-dfa98b74c47b.html",
       "award_ids": [
@@ -137351,7 +137357,7 @@
       "fecha_apertura_ofertas": "2026-10-13",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "FELIX MANUEL BRIZUELA RODAS",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f19faf0-b9fe-6cd0-b955-bba1802b256c.html",
       "award_ids": [
@@ -138196,7 +138202,7 @@
       "fecha_apertura_ofertas": "2026-10-19",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "INGENIEROS CONSULTORES INDUSTRIALES S.A.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1b2aae-307a-6088-8cd2-b9e19d983d5e.html",
       "award_ids": [
@@ -140223,7 +140229,7 @@
       "fecha_apertura_ofertas": "2026-10-14",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "NELSON FEDERICO SEGOVIA AZUCAS",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1b12be-4fd5-60f2-9eaa-499754c95661.html",
       "award_ids": [
@@ -140715,7 +140721,7 @@
       "fecha_apertura_ofertas": "2026-10-15",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "CESAR DANIEL RAMIREZ DUARTE",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f19b1f4-765f-6898-baae-bb188f6bfee8.html",
       "award_ids": [
@@ -141332,7 +141338,7 @@
       "fecha_apertura_ofertas": "2026-10-21",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 2,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 2,
       "proveedores_adjudicados": "OMNI S.A.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1b0261-1343-60fc-8ab9-3d7661789615.html",
       "award_ids": [
@@ -141385,7 +141391,7 @@
       "fecha_apertura_ofertas": "2026-10-28",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "GRUPO SAN ALFREDO S.R.L. ",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1ac6e0-d760-6136-bc23-453f7665d262.html",
       "award_ids": [
@@ -141829,7 +141835,7 @@
       "estado": "En Convocatoria (Abierta)",
       "categoria": "Bienes - Equipos Accesorios y Suministros Medicos",
       "fecha_publicacion": "2026-09-26",
-      "fecha_apertura_ofertas": "2026-12-03",
+      "fecha_apertura_ofertas": "2026-12-16",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 0,
       "cantidad_contratos": 0,
@@ -142024,7 +142030,7 @@
       "fecha_apertura_ofertas": "2026-10-19",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 2,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 2,
       "proveedores_adjudicados": "ARMANDO ANTONIO GAMARRA BORJA, SANATORIO INTERNACIONAL S.A ",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1b1ca6-38f2-687a-a927-7d08a984f91b.html",
       "award_ids": [
@@ -142829,8 +142835,8 @@
       "proveedores_adjudicados": "COASEGURO PATRIA S.A. DE SEGUROS Y REASEGUROS Y ASEGURADORA YACYRETA S.A. DE SEGUROS, FENIX S.A. DE SEGUROS Y REASEGUROS",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1aabc1-9d84-628a-9f03-cb17a3bc412c.html",
       "award_ids": [
-        "1f1de908-0797-627c-a730-25bddcaf62bb",
-        "1f1de911-a10c-6c3c-85ce-2d04af0f52b5"
+        "1f1de911-a10c-6c3c-85ce-2d04af0f52b5",
+        "1f1de908-0797-627c-a730-25bddcaf62bb"
       ],
       "enriquecido": true,
       "monto_adjudicado": null,
@@ -143008,8 +143014,8 @@
       "proveedores_adjudicados": "COMTEL SOCIEDAD ANÓNIMA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1a2189-f830-6f66-b3a1-03d77d91dcd4.html",
       "award_ids": [
-        "1f1dc426-cd94-6db4-a28a-e3d9c893fb42",
-        "1f1dc409-d4fb-6bd8-a274-e1055dc3462f"
+        "1f1dc409-d4fb-6bd8-a274-e1055dc3462f",
+        "1f1dc426-cd94-6db4-a28a-e3d9c893fb42"
       ],
       "enriquecido": true,
       "monto_adjudicado": null,
@@ -143460,7 +143466,7 @@
       "fecha_apertura_ofertas": "2026-10-15",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "CIVEX , SOCIEDAD ANONIMA (CIVIL ENGINEERING & CONSTRUCCION EXCELLENCE SOCIEDAD ANONIMA)",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1b1287-cd68-6852-af5d-9dcb8a45e10a.html",
       "award_ids": [
@@ -144915,7 +144921,7 @@
       "fecha_apertura_ofertas": "2026-11-09",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "SOFTSHOP SA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1ac885-51a8-6f06-bd9f-313c536c995e.html",
       "award_ids": [
@@ -145862,7 +145868,7 @@
       "fecha_apertura_ofertas": "2026-10-15",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "CONSORCIO V&P",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1b12a9-19d9-6df0-92ea-29f783312e24.html",
       "award_ids": [
@@ -154665,8 +154671,8 @@
       "proveedores_adjudicados": "DIEGO JOAQUIN RODRIGUEZ BARRIOS, HUGO FELIX BENITEZ PERALTA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1b1d86-4a8a-6246-b9fe-b5034c9a7630.html",
       "award_ids": [
-        "1f1da0cb-deb8-62f4-a56c-9977fa8aa4d8",
-        "1f1da0c8-afae-6560-a6be-173167fbb23f"
+        "1f1da0c8-afae-6560-a6be-173167fbb23f",
+        "1f1da0cb-deb8-62f4-a56c-9977fa8aa4d8"
       ]
     },
     "ocds-03ad3f-487534-1": {
@@ -154906,7 +154912,7 @@
       "fecha_apertura_ofertas": "2026-10-16",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "JUSTO PASTOR MOLAS HERMOSA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1b5eef-a731-6ec2-be38-d7ddc5c9428a.html",
       "award_ids": [
@@ -159291,7 +159297,7 @@
       "tender_id_completo": "1f16a6d0-0c77-61ba-87af-eb91d8fb43ab",
       "nombre_licitacion": "SBEN2031-26 Adquisición de Licencias de Software para Ciberseguridad, Comunicación y Control",
       "convocante": "Administración Nacional de Electricidad (ANDE)",
-      "estado": "En Convocatoria (Abierta)",
+      "estado": "En Evaluacion (Cerrada)",
       "categoria": "Bienes - Tecnologias de Informacion, Telecomunicaciones y Radiodifusiones",
       "fecha_publicacion": "2026-10-08",
       "fecha_apertura_ofertas": "2026-12-01",
@@ -160004,12 +160010,12 @@
       "fecha_apertura_ofertas": "2026-10-23",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 2,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 2,
       "proveedores_adjudicados": "Agropar Trading Import Export S.A, MGC INSUMOS",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1b36a1-47be-6a10-aaa6-c7abb9d358a0.html",
       "award_ids": [
-        "1f1dc41c-cdc9-606e-8efb-0742b98bb59f",
-        "1f1dc460-c844-6960-bca7-4548c478a5e1"
+        "1f1dc460-c844-6960-bca7-4548c478a5e1",
+        "1f1dc41c-cdc9-606e-8efb-0742b98bb59f"
       ]
     },
     "ocds-03ad3f-493553-1": {
@@ -160247,7 +160253,7 @@
       "fecha_apertura_ofertas": "2026-10-19",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "EL PRODUCTOR S.A. .SEGUROS",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f197407-ede4-6880-8bfd-0ffc630d405a.html",
       "award_ids": [
@@ -160652,7 +160658,7 @@
       "fecha_apertura_ofertas": "2026-10-21",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "NERI JAVIER CABALLERO PAEZ",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1bd926-4ced-6554-b21f-4b6f8c2a92ad.html",
       "award_ids": [
@@ -161461,7 +161467,7 @@
       "fecha_apertura_ofertas": "2026-10-26",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "ASEGURADORA YACYRETA S.A. DE SEGUROS",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1bd9c8-7f1a-62c8-8842-856a9137a297.html",
       "award_ids": [
@@ -161787,7 +161793,7 @@
       "fecha_apertura_ofertas": "2026-10-19",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "YVAGA E.A.S.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1bbfb5-9622-6290-a629-8dbe22a782af.html",
       "award_ids": [
@@ -162014,14 +162020,14 @@
       "proveedores_adjudicados": "CHARPENTIER SRL, Emprendimientos del Sur S.A., HUGO FELIX BENITEZ PERALTA, IN SITU S.A., LABSOL S.A., PARGOS TECH S.A, PY LOGISTICA S.A., SIX TECHNOLOGY GROUP E.A.S.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1a6d50-9811-6b9a-9608-d51efcfbe8a1.html",
       "award_ids": [
-        "1f1def50-2727-6512-9162-6b9f1bf5563a",
-        "1f1def5d-a76b-6aae-8eb9-035c033cd201",
-        "1f1def63-b18b-6844-8e26-3bf669711276",
-        "1f1def66-be6a-6b34-8e5f-f55170d4c161",
-        "1f1def78-c703-645a-a497-f96d40140099",
         "1f1def84-862d-6e06-8af2-999dc5685ece",
-        "1f1e3880-04e1-60e2-88fe-09e886cd37e0",
-        "1f1e388d-377b-631a-91af-75738efb8cdb"
+        "1f1def5d-a76b-6aae-8eb9-035c033cd201",
+        "1f1def66-be6a-6b34-8e5f-f55170d4c161",
+        "1f1def63-b18b-6844-8e26-3bf669711276",
+        "1f1def78-c703-645a-a497-f96d40140099",
+        "1f1e388d-377b-631a-91af-75738efb8cdb",
+        "1f1def50-2727-6512-9162-6b9f1bf5563a",
+        "1f1e3880-04e1-60e2-88fe-09e886cd37e0"
       ]
     },
     "ocds-03ad3f-490965": {
@@ -163441,7 +163447,7 @@
       "fecha_apertura_ofertas": "2026-10-21",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "CARLOS ANTONIO BARRIENTOS GODOY",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1bda3a-7cbb-62d0-ada7-b1996e358460.html",
       "award_ids": [
@@ -163473,16 +163479,22 @@
       "tender_id_completo": "1f1b5c70-6f2a-68e8-9aa7-3b16bc059c33",
       "nombre_licitacion": "SBEN N° 14/2026 - ADQUISICION DE HIDROXICLOROQUINA Y AZATIOPRINA PARA EL PRONAER Y EL INAT DEL MSPYBS",
       "convocante": "Ministerio de Salud Pública y Bienestar Social (MSPBS)",
-      "estado": "En Evaluacion (Cerrada)",
+      "estado": "Adjudicada",
       "categoria": "Bienes - Medicamentos y Productos Farmaceuticos",
       "fecha_publicacion": "2026-10-12",
       "fecha_apertura_ofertas": "2026-10-26",
       "modalidad": "Subasta a la baja electrónica nacional",
-      "cantidad_adjudicaciones": 0,
+      "cantidad_adjudicaciones": 5,
       "cantidad_contratos": 0,
-      "proveedores_adjudicados": "",
+      "proveedores_adjudicados": "Bioethic Pharma S.A., CIENTIFICA RAGUSA S.A., EUROQUIMICA S.A., LABORATORIO DE PRODUCTOS ÉTICOS COMERCIAL E INDUSTRIAL S.A., QUIMFA S.A.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1b5c70-6f2a-68e8-9aa7-3b16bc059c33.html",
-      "award_ids": []
+      "award_ids": [
+        "1f1e78ec-e37d-6376-9fbd-3148e9087999",
+        "1f1e78e9-7eb3-6650-a21c-b19bb9108262",
+        "1f1e78f0-e100-609a-8836-79f2ac9f01a1",
+        "1f1e78e3-c165-63dc-8d17-0bc858155378",
+        "1f1e78f5-bf0a-69b8-94ec-f55974f07d27"
+      ]
     },
     "ocds-03ad3f-481129-1": {
       "ocid": "ocds-03ad3f-481129-1",
@@ -164716,7 +164728,7 @@
       "fecha_apertura_ofertas": "2026-10-26",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "MEDICAL QUIMICA S.A",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1b1233-1fd5-6f2c-b79a-21cb4cd33ca7.html",
       "award_ids": [
@@ -164828,7 +164840,7 @@
       "fecha_apertura_ofertas": "2026-11-02",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "DIEGO JOAQUIN RODRIGUEZ BARRIOS",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1aae3f-779c-63d0-8f8a-f7d9477b9614.html",
       "award_ids": [
@@ -165484,7 +165496,7 @@
       "fecha_apertura_ofertas": "2026-10-23",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "JULIO CESAR GOMEZ RODRIGUEZ",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1bdb65-54a2-6ad8-a7ce-092cbee4262c.html",
       "award_ids": [
@@ -165804,7 +165816,7 @@
       "fecha_apertura_ofertas": "2026-10-26",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "INFORMATION TECHNOLOGY CONSULTING SUPPORT SOCIEDAD ANONIMA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1a09d8-ea7e-6ef4-8fdb-c37b1f7b77a8.html",
       "award_ids": [
@@ -166043,7 +166055,7 @@
       "fecha_apertura_ofertas": "2026-10-26",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 2,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 2,
       "proveedores_adjudicados": "Carlos Ireneo Sena Caceres",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1bd9a1-cf4f-68e6-99d9-4de6f3bc9641.html",
       "award_ids": [
@@ -169116,6 +169128,40 @@
       "cantidad_contratos": 0,
       "proveedores_adjudicados": "",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1c687c-6099-6a04-83d6-fb408d68009e.html",
+      "award_ids": []
+    },
+    "ocds-03ad3f-494835-1": {
+      "ocid": "ocds-03ad3f-494835-1",
+      "id_llamado": "494835",
+      "tender_id_completo": "1f1e3530-a123-689a-946f-0f2236eb2298",
+      "nombre_licitacion": "ADQUISICION DE CUBIERTAS PARA LA MUNICIPALIDAD DE EDELIRA - AD REFERENDUM PRESUPUESTO 2027.-",
+      "convocante": "Municipalidad de Edelira",
+      "estado": "En Convocatoria (Abierta)",
+      "categoria": "Bienes - Vehiculos Comerciales, Militares y Particulares - Accesorios y Componentes",
+      "fecha_publicacion": "2026-12-01",
+      "fecha_apertura_ofertas": "2026-12-16",
+      "modalidad": "Menor cuantía nacional",
+      "cantidad_adjudicaciones": 0,
+      "cantidad_contratos": 0,
+      "proveedores_adjudicados": "",
+      "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1e3530-a123-689a-946f-0f2236eb2298.html",
+      "award_ids": []
+    },
+    "ocds-03ad3f-494834-1": {
+      "ocid": "ocds-03ad3f-494834-1",
+      "id_llamado": "494834",
+      "tender_id_completo": "1f1e35cb-2578-660a-81c3-13b21c2871ce",
+      "nombre_licitacion": "ADQUISICION DE COMBUSTIBLE PARA LA MUNICIPALIDAD DE EDELIRA - AD REFEENDUM PRESUPUESTO 2027.-",
+      "convocante": "Municipalidad de Edelira",
+      "estado": "En Convocatoria (Abierta)",
+      "categoria": "Bienes - Combustibles Aditivos para combustibles, Lubricantes y Materiales Anticorrosivos",
+      "fecha_publicacion": "2026-12-01",
+      "fecha_apertura_ofertas": "2026-12-16",
+      "modalidad": "Menor cuantía nacional",
+      "cantidad_adjudicaciones": 0,
+      "cantidad_contratos": 0,
+      "proveedores_adjudicados": "",
+      "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1e35cb-2578-660a-81c3-13b21c2871ce.html",
       "award_ids": []
     }
   }
