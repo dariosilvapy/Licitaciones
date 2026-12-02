@@ -1,6 +1,6 @@
 {
   "anio": "2019",
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-12-02",
   "total": 15888,
   "procesos": {
     "ocds-03ad3f-364737-1": {
@@ -3887,11 +3887,14 @@
       "proveedores_adjudicados": "CIE S.A., Consorcio CT, TOCSA S.A.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/357271-lp1483-19-proyecto-construccion-e-interconexion-subestacion-santa-rita-1.html",
       "award_ids": [
-        "357271-consorcio-ct-2-5",
         "357271-cie-s-a-2",
+        "357271-consorcio-ct-2-5",
         "357271-talavera-ortellado-construcciones-sa-t-o-c-s-a-3"
       ],
-      "fecha_apertura_real": "2019-07-10",
+      "enriquecido": true,
+      "monto_adjudicado": 0,
+      "monto_adjudicado_gs": 0,
+      "monto_adjudicado_usd": 17958686,
       "monto_estimado": 20993540,
       "proveedores_montos": [
         {
@@ -3910,10 +3913,7 @@
           "moneda": "USD"
         }
       ],
-      "monto_adjudicado_gs": 0,
-      "monto_adjudicado_usd": 17958686,
-      "monto_adjudicado": 0,
-      "enriquecido": true
+      "fecha_apertura_real": "2019-07-10"
     },
     "ocds-03ad3f-366560-1": {
       "ocid": "ocds-03ad3f-366560-1",
