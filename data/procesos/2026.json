@@ -36485,7 +36485,7 @@
       "nombre_licitacion": "ADQUISICIÓN DE ELEMENTOS E INSUMOS DE LIMPIEZA PARA LA MUNICIPALIDAD DE ENCARNACIÓN - CONTRATO ABIERTO",
       "convocante": "Municipalidad de Encarnación",
       "estado": "Adjudicada",
-      "categoria": "Bienes - Productos quimicos incluyendo los bio-quimicos y gases industriales",
+      "categoria": "Bienes - Equipos y Suministros de limpieza",
       "fecha_publicacion": "2026-02-26",
       "fecha_apertura_ofertas": "2026-03-16",
       "modalidad": "Menor cuantía nacional",
@@ -36496,9 +36496,10 @@
       "award_ids": [
         "1f138f0d-3a64-6b64-a2a3-c988bd2ef472"
       ],
-      "fecha_apertura_real": "2026-03-16",
-      "monto_adjudicado": 155000000,
       "enriquecido": true,
+      "monto_adjudicado": 155000000,
+      "monto_adjudicado_gs": 155000000,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 155000000,
       "proveedores_montos": [
         {
@@ -36507,8 +36508,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 155000000,
-      "monto_adjudicado_usd": 0
+      "fecha_apertura_real": "2026-03-16"
     },
     "ocds-03ad3f-480194-1": {
       "ocid": "ocds-03ad3f-480194-1",
@@ -46215,21 +46215,23 @@
       "tender_id_completo": "1f117f22-2cf8-6252-bab2-71bb2bdf3d3c",
       "nombre_licitacion": "RECONSTRUCCION Y READECUACION DE LA CANCHA DE FUTBOL DE LA PLAZA DE ARMAS",
       "convocante": "Municipalidad de Encarnación",
-      "estado": "En Evaluacion (Cerrada)",
+      "estado": "Adjudicada",
       "categoria": "Obras - Servicios de Contratacion Agricola Pesquera, Forestal y de Fauna",
       "fecha_publicacion": "2026-03-17",
       "fecha_apertura_ofertas": "2026-03-30",
       "modalidad": "Menor cuantía nacional",
-      "cantidad_adjudicaciones": 0,
-      "cantidad_contratos": 0,
-      "proveedores_adjudicados": "",
+      "cantidad_adjudicaciones": 1,
+      "cantidad_contratos": 1,
+      "proveedores_adjudicados": "INTEC INGENIERIA S.A.E",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f117f22-2cf8-6252-bab2-71bb2bdf3d3c.html",
-      "award_ids": [],
-      "fecha_apertura_real": "2026-03-30",
+      "award_ids": [
+        "1f147cec-e356-6218-b4af-c5ef2aff6b03"
+      ],
+      "enriquecido": true,
+      "monto_adjudicado": null,
       "monto_estimado": 277243878,
       "proveedores_montos": [],
-      "monto_adjudicado": null,
-      "enriquecido": true
+      "fecha_apertura_real": "2026-03-30"
     },
     "ocds-03ad3f-478234": {
       "ocid": "ocds-03ad3f-478234",
@@ -52034,20 +52036,21 @@
       "nombre_licitacion": "READECUACIÓN DE CANCHAS DE HANDBALL, GRADERÍAS, OFICINA, DEPOSITO, SANITARIOS - PARQUE DE LA CIUDAD.",
       "convocante": "Municipalidad de Encarnación",
       "estado": "Adjudicada",
-      "categoria": "Obras - Servicios de Construccion y Mantenimiento",
+      "categoria": "Obras - Sistemas Equipos y Componentes de Distribucion y Acondicionamiento",
       "fecha_publicacion": "2026-03-05",
       "fecha_apertura_ofertas": "2026-03-20",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 1,
+      "cantidad_contratos": 2,
       "proveedores_adjudicados": "JORGE OMAR GARCIA ROLIN",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f105bd4-a323-6e9e-a8df-855cb0b0f100.html",
       "award_ids": [
         "1f1290a1-9862-65e2-85c6-61ff799b6052"
       ],
-      "fecha_apertura_real": "2026-03-20",
-      "monto_adjudicado": 488510285,
       "enriquecido": true,
+      "monto_adjudicado": 488510285,
+      "monto_adjudicado_gs": 488510285,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 534529240,
       "proveedores_montos": [
         {
@@ -52056,8 +52059,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 488510285,
-      "monto_adjudicado_usd": 0
+      "fecha_apertura_real": "2026-03-20"
     },
     "ocds-03ad3f-488843-1": {
       "ocid": "ocds-03ad3f-488843-1",
@@ -108870,8 +108872,8 @@
       "proveedores_adjudicados": "CIA. COMERCIAL GENERAL INDUSTRIAL SOCIEDAD DE RESPONSABILIDAD LIMITADA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f194de8-008b-627c-97ce-955b3569d6bb.html",
       "award_ids": [
-        "089d1f69-6b58-4f91-94cb-cbdffe150a0f",
         "1f1d1376-a957-608e-a50e-85231eb02a92",
+        "089d1f69-6b58-4f91-94cb-cbdffe150a0f",
         "08df925e-5a12-4925-b026-ee8c708764c6",
         "aab9abd3-3d0c-4bdd-8400-f9d9472a1974"
       ],
@@ -168891,7 +168893,7 @@
       "fecha_apertura_ofertas": "2026-07-23",
       "modalidad": "Menor cuantía nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "FIRE MASTER SRL",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f09e056-f06b-6878-b4ae-1958772d1ee4.html",
       "award_ids": [
