@@ -10415,12 +10415,12 @@
       "proveedores_adjudicados": "CONSORCIO \"ARTIGAS\", CONSORCIO ELÉCTRICO PARAGUAYO, CONSORCIO ETTA II, CONSORCIO IBCC, CONSORCIO METROPOLITANO II, CONSORCIO P.I.C.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/376534-lp1551-21-mejoramiento-refuerzo-sistema-distribucion-area-metropolitana-distritos-de-1.html",
       "award_ids": [
-        "376534-consorcio-p-i-c-12",
-        "376534-consorcio-etta-ii-12",
-        "376534-consorcio-ibcc-12",
         "376534-consorcio-electrico-paraguayo-12",
         "376534-consorcio-metropolitano-ii-12",
-        "376534-consorcio-artigas-1-12"
+        "376534-consorcio-artigas-1-12",
+        "376534-consorcio-p-i-c-12",
+        "376534-consorcio-etta-ii-12",
+        "376534-consorcio-ibcc-12"
       ],
       "enriquecido": true,
       "monto_adjudicado": 0,
@@ -24722,7 +24722,10 @@
       "award_ids": [
         "394650-segel-logistica-s-a-1"
       ],
-      "fecha_apertura_real": "2021-07-28",
+      "enriquecido": true,
+      "monto_adjudicado": 150000000,
+      "monto_adjudicado_gs": 150000000,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 150000000,
       "proveedores_montos": [
         {
@@ -24731,10 +24734,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 150000000,
-      "monto_adjudicado_usd": 0,
-      "monto_adjudicado": 150000000,
-      "enriquecido": true
+      "fecha_apertura_real": "2021-07-28"
     },
     "ocds-03ad3f-388548-1": {
       "ocid": "ocds-03ad3f-388548-1",
