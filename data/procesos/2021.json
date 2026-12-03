@@ -1,6 +1,6 @@
 {
   "anio": "2021",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "total": 11976,
   "procesos": {
     "ocds-03ad3f-400008": {
@@ -25819,8 +25819,8 @@
       "proveedores_adjudicados": "Consorcio María Auxiliadora, OCHO A S.A.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/376413-lpi-1596-20-proyecto-construccion-e-interconexion-subestacion-maria-auxiliadora-1.html",
       "award_ids": [
-        "376413-consorcio-maria-auxiliadora-3",
-        "376413-ocho-s-a-1"
+        "376413-ocho-s-a-1",
+        "376413-consorcio-maria-auxiliadora-3"
       ],
       "enriquecido": true,
       "monto_adjudicado": 0,
@@ -38502,11 +38502,14 @@
       "proveedores_adjudicados": "CRISPIN RUFFINELLI FERNANDEZ, JOSÉ GERÓNIMO DORIGONI ZARZA, POTENSA HIDRAULICA SRL",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/391696-lp1675-21-servicio-reparacion-mantenimiento-camiones-flota-ande-modalidad-contrato-1.html",
       "award_ids": [
-        "391696-spare-part-srl-3",
         "391696-crispin-ruffinelli-fernandez-4",
+        "391696-spare-part-srl-3",
         "391696-jose-geronimo-dorigoni-zarza-5"
       ],
-      "fecha_apertura_real": "2021-11-15",
+      "enriquecido": true,
+      "monto_adjudicado": 3650000000,
+      "monto_adjudicado_gs": 3650000000,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 3800000000,
       "proveedores_montos": [
         {
@@ -38525,10 +38528,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 3650000000,
-      "monto_adjudicado_usd": 0,
-      "monto_adjudicado": 3650000000,
-      "enriquecido": true
+      "fecha_apertura_real": "2021-11-15"
     },
     "ocds-03ad3f-394864-1": {
       "ocid": "ocds-03ad3f-394864-1",
