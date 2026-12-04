@@ -16998,13 +16998,13 @@
       "award_ids": [
         "440208-dynamus-s-a-1"
       ],
-      "fecha_apertura_real": "2024-04-10",
-      "monto_estimado": 1033774398,
-      "proveedores_montos": [],
+      "enriquecido": true,
+      "monto_adjudicado": null,
       "monto_adjudicado_gs": null,
       "monto_adjudicado_usd": null,
-      "monto_adjudicado": null,
-      "enriquecido": true,
+      "monto_estimado": 1033774398,
+      "proveedores_montos": [],
+      "fecha_apertura_real": "2024-04-10",
       "enriquecimiento_nota": "algunas adjudicaciones no se pudieron consultar"
     },
     "ocds-03ad3f-439943-1": {
@@ -123347,7 +123347,10 @@
       "award_ids": [
         "438884-coeficiente-s-r-l-1"
       ],
-      "fecha_apertura_real": "2024-02-16",
+      "enriquecido": true,
+      "monto_adjudicado": 220000000,
+      "monto_adjudicado_gs": 220000000,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 220000000,
       "proveedores_montos": [
         {
@@ -123356,10 +123359,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 220000000,
-      "monto_adjudicado_usd": 0,
-      "monto_adjudicado": 220000000,
-      "enriquecido": true
+      "fecha_apertura_real": "2024-02-16"
     },
     "ocds-03ad3f-450899-1": {
       "ocid": "ocds-03ad3f-450899-1",
