@@ -1,6 +1,6 @@
 {
   "anio": "2019",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-11",
   "total": 15888,
   "procesos": {
     "ocds-03ad3f-364737-1": {
@@ -6160,7 +6160,10 @@
       "award_ids": [
         "357267-tecnoedil-s-a-constructora-1"
       ],
-      "fecha_apertura_real": "2019-12-18",
+      "enriquecido": true,
+      "monto_adjudicado": 0,
+      "monto_adjudicado_gs": 0,
+      "monto_adjudicado_usd": 9711112,
       "monto_estimado": 11801555,
       "proveedores_montos": [
         {
@@ -6169,10 +6172,7 @@
           "moneda": "USD"
         }
       ],
-      "monto_adjudicado_gs": 0,
-      "monto_adjudicado_usd": 9711112,
-      "monto_adjudicado": 0,
-      "enriquecido": true
+      "fecha_apertura_real": "2019-12-18"
     },
     "ocds-03ad3f-364775-1": {
       "ocid": "ocds-03ad3f-364775-1",
