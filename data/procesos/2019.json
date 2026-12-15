@@ -1,6 +1,6 @@
 {
   "anio": "2019",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "total": 15888,
   "procesos": {
     "ocds-03ad3f-364737-1": {
@@ -770,7 +770,10 @@
         "357269-compania-tecnica-paraguaya-cotepa-srl-3",
         "357269-consorcio-cie-tesa-2"
       ],
-      "fecha_apertura_real": "2020-05-07",
+      "enriquecido": true,
+      "monto_adjudicado": 0,
+      "monto_adjudicado_gs": 0,
+      "monto_adjudicado_usd": 26141414,
       "monto_estimado": 33068835,
       "proveedores_montos": [
         {
@@ -784,10 +787,7 @@
           "moneda": "USD"
         }
       ],
-      "monto_adjudicado_gs": 0,
-      "monto_adjudicado_usd": 26141414,
-      "monto_adjudicado": 0,
-      "enriquecido": true
+      "fecha_apertura_real": "2020-05-07"
     },
     "ocds-03ad3f-367046-1": {
       "ocid": "ocds-03ad3f-367046-1",
