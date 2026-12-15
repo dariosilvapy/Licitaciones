@@ -1,6 +1,6 @@
 {
   "anio": "2024",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "total": 9013,
   "procesos": {
     "ocds-03ad3f-452230": {
@@ -255639,7 +255639,10 @@
       "award_ids": [
         "1efa838b-87bf-6d42-8cb0-e915fe0dd5c1"
       ],
-      "fecha_apertura_real": "2024-11-01",
+      "enriquecido": true,
+      "monto_adjudicado": 14300000,
+      "monto_adjudicado_gs": 14300000,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 30000000,
       "proveedores_montos": [
         {
@@ -255648,10 +255651,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 14300000,
-      "monto_adjudicado_usd": 0,
-      "monto_adjudicado": 14300000,
-      "enriquecido": true
+      "fecha_apertura_real": "2024-11-01"
     },
     "ocds-03ad3f-456292-1": {
       "ocid": "ocds-03ad3f-456292-1",
