@@ -1,6 +1,6 @@
 {
   "anio": "2024",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-21",
   "total": 9013,
   "procesos": {
     "ocds-03ad3f-452230": {
@@ -260283,13 +260283,16 @@
       "fecha_apertura_ofertas": "2024-10-21",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 1,
+      "cantidad_contratos": 2,
       "proveedores_adjudicados": "MECANICAR SOCIEDAD ANONIMA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1ef66ca7-0d61-6e46-a124-0f6d7ba213b0.html",
       "award_ids": [
         "1efadc38-9f69-6d34-8172-17db36046264"
       ],
-      "fecha_apertura_real": "2024-10-21",
+      "enriquecido": true,
+      "monto_adjudicado": 1500000000,
+      "monto_adjudicado_gs": 1500000000,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 1500000000,
       "proveedores_montos": [
         {
@@ -260298,10 +260301,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 1500000000,
-      "monto_adjudicado_usd": 0,
-      "monto_adjudicado": 1500000000,
-      "enriquecido": true
+      "fecha_apertura_real": "2024-10-21"
     },
     "ocds-03ad3f-455779-1": {
       "ocid": "ocds-03ad3f-455779-1",
