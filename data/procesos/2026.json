@@ -1,7 +1,7 @@
 {
   "anio": "2026",
   "last_updated": "2026-12-22",
-  "total": 6519,
+  "total": 6520,
   "procesos": {
     "ocds-03ad3f-483383-1": {
       "ocid": "ocds-03ad3f-483383-1",
@@ -90356,16 +90356,18 @@
       "tender_id_completo": "1f15905a-f8f6-63de-959d-0dd9c61aee42",
       "nombre_licitacion": "MCN N° 128/2025 Servicio de Reparación de Radiadores para Vehículos de la ANDE, bajo la modalidad de Contrato Abierto",
       "convocante": "Administración Nacional de Electricidad (ANDE)",
-      "estado": "En Evaluacion (Cerrada)",
+      "estado": "Adjudicada",
       "categoria": "Servicios - Servicios de Transporte Almacenaje y Correo",
       "fecha_publicacion": "2026-08-20",
       "fecha_apertura_ofertas": "2026-09-15",
       "modalidad": "Menor cuantía nacional",
-      "cantidad_adjudicaciones": 0,
+      "cantidad_adjudicaciones": 1,
       "cantidad_contratos": 0,
-      "proveedores_adjudicados": "",
+      "proveedores_adjudicados": "VICTOR ROLANDO LOPEZ VAZQUEZ",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f15905a-f8f6-63de-959d-0dd9c61aee42.html",
-      "award_ids": [],
+      "award_ids": [
+        "1f1ded1d-935f-63c2-8ec1-61b9f3eaedc4"
+      ],
       "enriquecido": true,
       "monto_adjudicado": null,
       "monto_estimado": 170000000,
@@ -123408,7 +123410,7 @@
       "fecha_apertura_ofertas": "2026-10-15",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 1,
-      "cantidad_contratos": 0,
+      "cantidad_contratos": 1,
       "proveedores_adjudicados": "CASA BOLLER S.A.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f176e1d-7a77-6678-a4a6-cf079a0d246e.html",
       "award_ids": [
@@ -145009,16 +145011,18 @@
       "tender_id_completo": "1f1a881c-57b4-62c8-a4b3-9149879d2b2a",
       "nombre_licitacion": "Contratación de Servicios de Fiscalización de Obras de Construcción de Sistemas de Abastecimiento de Agua Potable en los Departamentos de Presidente Hayes y Concepción.",
       "convocante": "Servicio Nacional de Saneamiento Ambiental- SENASA (SENASA) / Ministerio de Salud Pública y Bienestar Social",
-      "estado": "En Convocatoria (Abierta)",
+      "estado": "Adjudicada",
       "categoria": "Consultoria - Servicios basados en ingenieria investigacion y tecnologia",
       "fecha_publicacion": "2026-09-29",
       "fecha_apertura_ofertas": "2026-10-28",
       "modalidad": "Licitación Pública Nacional",
-      "cantidad_adjudicaciones": 0,
+      "cantidad_adjudicaciones": 1,
       "cantidad_contratos": 0,
-      "proveedores_adjudicados": "",
+      "proveedores_adjudicados": "CONSORCIO HIDROPAR",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1a881c-57b4-62c8-a4b3-9149879d2b2a.html",
-      "award_ids": [],
+      "award_ids": [
+        "1f1ded55-c696-647e-b1a5-0d5d94dfded3"
+      ],
       "enriquecido": true,
       "monto_adjudicado": null,
       "monto_adjudicado_gs": null,
@@ -150014,9 +150018,9 @@
       "proveedores_adjudicados": "CATETERES Y AFINES S.A., G T SCIENTIFIC S.A., MACRO SCIENCE SOCIEDAD ANÓNIMA",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f189b99-69b1-664a-8fb4-9f5f5f3f4909.html",
       "award_ids": [
-        "1f1deb5f-e19f-642a-a830-5792dd79d969",
         "1f1deb4d-1cc1-6688-9a01-97a9ebbf8ac5",
-        "1f1deb4e-684a-6072-9f49-cfb534faa987"
+        "1f1deb4e-684a-6072-9f49-cfb534faa987",
+        "1f1deb5f-e19f-642a-a830-5792dd79d969"
       ],
       "enriquecido": true,
       "monto_adjudicado": null,
@@ -166583,11 +166587,12 @@
       "fecha_publicacion": "2026-07-08",
       "fecha_apertura_ofertas": "2026-10-23",
       "modalidad": "Licitación pública internacional",
-      "cantidad_adjudicaciones": 1,
+      "cantidad_adjudicaciones": 2,
       "cantidad_contratos": 0,
-      "proveedores_adjudicados": "Transformadores e Serviços de Energia das Américas S.A.",
+      "proveedores_adjudicados": "ELECTROPAR SA, Transformadores e Serviços de Energia das Américas S.A.",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f17536c-f913-6e12-96dd-4567bb77f402.html",
       "award_ids": [
+        "1f1ded8c-e8e6-6c5e-8646-49664888b03b",
         "1f1e41d4-8bcb-61c2-b3e6-8b58eb2f4ec2"
       ]
     },
@@ -170430,6 +170435,23 @@
       "cantidad_contratos": 0,
       "proveedores_adjudicados": "",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1e2094-a09e-674a-a6cc-43cf65cf8b32.html",
+      "award_ids": []
+    },
+    "ocds-03ad3f-492899-1": {
+      "ocid": "ocds-03ad3f-492899-1",
+      "id_llamado": "492899",
+      "tender_id_completo": "1f1c0ea5-56c7-6b2e-8b3f-2916bb1c2130",
+      "nombre_licitacion": "Adquisición  Alimentos para Animales del RC4-Ad Referéndum",
+      "convocante": "Comando del Ejercito Uoc 2 / Ministerio de Defensa Nacional",
+      "estado": "En Convocatoria (Abierta)",
+      "categoria": "Bienes - Material Accesorios y Suministros de Plantas y Animales Vivos",
+      "fecha_publicacion": "2026-12-22",
+      "fecha_apertura_ofertas": "2027-01-08",
+      "modalidad": "Licitación Pública Nacional",
+      "cantidad_adjudicaciones": 0,
+      "cantidad_contratos": 0,
+      "proveedores_adjudicados": "",
+      "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1c0ea5-56c7-6b2e-8b3f-2916bb1c2130.html",
       "award_ids": []
     }
   }
