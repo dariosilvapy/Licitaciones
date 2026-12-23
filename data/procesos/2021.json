@@ -1,6 +1,6 @@
 {
   "anio": "2021",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "total": 11976,
   "procesos": {
     "ocds-03ad3f-400008": {
@@ -14719,11 +14719,14 @@
       "proveedores_adjudicados": "CONSORCIO INICIATIVAS MACH, Consorcio Norteco, LUIS RODRIGO BOVEDA SAMANIEGO",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/398943-llamado-mopc-n-47-2021-licictacion-publica-internacional-mantenimiento-caminos-rural-1.html",
       "award_ids": [
+        "398943-consorcio-iniciativas-mach-5",
         "398943-consorcio-norteco-3",
-        "398943-luis-rodrigo-boveda-samaniego-4",
-        "398943-consorcio-iniciativas-mach-5"
+        "398943-luis-rodrigo-boveda-samaniego-4"
       ],
-      "fecha_apertura_real": "2021-11-19",
+      "enriquecido": true,
+      "monto_adjudicado": 19522066610,
+      "monto_adjudicado_gs": 19522066610,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 25709879392,
       "proveedores_montos": [
         {
@@ -14742,10 +14745,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 19522066610,
-      "monto_adjudicado_usd": 0,
-      "monto_adjudicado": 19522066610,
-      "enriquecido": true
+      "fecha_apertura_real": "2021-11-19"
     },
     "ocds-03ad3f-403050-1": {
       "ocid": "ocds-03ad3f-403050-1",
