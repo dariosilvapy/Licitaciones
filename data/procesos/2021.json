@@ -1,6 +1,6 @@
 {
   "anio": "2021",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "total": 11976,
   "procesos": {
     "ocds-03ad3f-400008": {
@@ -17945,7 +17945,10 @@
       "award_ids": [
         "402399-consorcio-cep-2"
       ],
-      "fecha_apertura_real": "2021-12-17",
+      "enriquecido": true,
+      "monto_adjudicado": 39726337100,
+      "monto_adjudicado_gs": 39726337100,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 51588733281,
       "proveedores_montos": [
         {
@@ -17954,10 +17957,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 39726337100,
-      "monto_adjudicado_usd": 0,
-      "monto_adjudicado": 39726337100,
-      "enriquecido": true
+      "fecha_apertura_real": "2021-12-17"
     },
     "ocds-03ad3f-396512-1": {
       "ocid": "ocds-03ad3f-396512-1",
