@@ -1,7 +1,7 @@
 {
   "anio": "2026",
   "last_updated": "2026-12-29",
-  "total": 6543,
+  "total": 6545,
   "procesos": {
     "ocds-03ad3f-483383-1": {
       "ocid": "ocds-03ad3f-483383-1",
@@ -20602,9 +20602,10 @@
       "award_ids": [
         "1f13cc9f-3fbc-6178-aac9-49b7779cd5bf"
       ],
-      "fecha_apertura_real": "2026-03-25",
-      "monto_adjudicado": 364755221,
       "enriquecido": true,
+      "monto_adjudicado": 364755221,
+      "monto_adjudicado_gs": 364755221,
+      "monto_adjudicado_usd": 0,
       "monto_estimado": 456003358,
       "proveedores_montos": [
         {
@@ -20613,8 +20614,7 @@
           "moneda": "PYG"
         }
       ],
-      "monto_adjudicado_gs": 364755221,
-      "monto_adjudicado_usd": 0
+      "fecha_apertura_real": "2026-03-25"
     },
     "ocds-03ad3f-480135-1": {
       "ocid": "ocds-03ad3f-480135-1",
@@ -31967,16 +31967,18 @@
       "tender_id_completo": "1f126af6-55be-6c84-af79-a9543f5b8121",
       "nombre_licitacion": "REPARACIONES DE MAQUINARIA",
       "convocante": "Municipalidad de Santa Rosa Misiones",
-      "estado": "En Evaluacion (Cerrada)",
+      "estado": "Adjudicada",
       "categoria": "Servicios - Servicios de Produccion, Fabricacion Industrial y Mantenimientos de maquinarias",
       "fecha_publicacion": "2026-05-11",
       "fecha_apertura_ofertas": "2026-05-25",
       "modalidad": "Menor cuantía nacional",
-      "cantidad_adjudicaciones": 0,
-      "cantidad_contratos": 0,
-      "proveedores_adjudicados": "",
+      "cantidad_adjudicaciones": 1,
+      "cantidad_contratos": 1,
+      "proveedores_adjudicados": "ALCIDES DANIEL OLAZAR GONZALEZ",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f126af6-55be-6c84-af79-a9543f5b8121.html",
-      "award_ids": [],
+      "award_ids": [
+        "1f15db89-177c-6ed8-a369-810ad29f7c28"
+      ],
       "enriquecido": true,
       "monto_adjudicado": null,
       "monto_estimado": 136024949,
@@ -66255,16 +66257,18 @@
       "tender_id_completo": "1f11a2a4-d652-63ca-b6ad-cdd33192b113",
       "nombre_licitacion": "REFACCION Y MEJORAMIENTO DEL SALON MULTIUSO",
       "convocante": "Municipalidad de Santa Rosa Misiones",
-      "estado": "En Evaluacion (Cerrada)",
+      "estado": "Adjudicada",
       "categoria": "Obras - Servicios de Construccion y Mantenimiento",
       "fecha_publicacion": "2026-05-13",
       "fecha_apertura_ofertas": "2026-05-22",
       "modalidad": "Menor cuantía nacional",
-      "cantidad_adjudicaciones": 0,
-      "cantidad_contratos": 0,
-      "proveedores_adjudicados": "",
+      "cantidad_adjudicaciones": 1,
+      "cantidad_contratos": 2,
+      "proveedores_adjudicados": "ALFONSO BENITEZ AREVALOS",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f11a2a4-d652-63ca-b6ad-cdd33192b113.html",
-      "award_ids": [],
+      "award_ids": [
+        "1f16a4da-ff92-6efa-a0b1-a3ba57d0f648"
+      ],
       "enriquecido": true,
       "monto_adjudicado": null,
       "monto_estimado": 225600262,
@@ -70858,16 +70862,18 @@
       "tender_id_completo": "1f1252fe-e4e4-657c-94e2-97adc744046b",
       "nombre_licitacion": "Adquisición de Equipos de Aire Acondicionado para Instituciones Educativas",
       "convocante": "Municipalidad de Santa Rosa Misiones",
-      "estado": "En Evaluacion (Cerrada)",
+      "estado": "Adjudicada",
       "categoria": "Bienes - Sistemas Equipos y Componentes de Distribucion y Acondicionamiento",
       "fecha_publicacion": "2026-04-28",
       "fecha_apertura_ofertas": "2026-05-08",
       "modalidad": "Menor cuantía nacional",
-      "cantidad_adjudicaciones": 0,
-      "cantidad_contratos": 0,
-      "proveedores_adjudicados": "",
+      "cantidad_adjudicaciones": 1,
+      "cantidad_contratos": 1,
+      "proveedores_adjudicados": "DANIEL GAUTO BENITEZ",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1252fe-e4e4-657c-94e2-97adc744046b.html",
-      "award_ids": [],
+      "award_ids": [
+        "1f15379a-c9bd-6a36-b53f-e5ad454fdd6f"
+      ],
       "enriquecido": true,
       "monto_adjudicado": null,
       "monto_estimado": 546065388,
@@ -84929,7 +84935,7 @@
       "nombre_licitacion": "ADQUISICIÓN DE CINTAS, TINTAS Y TONERS",
       "convocante": "Circunscripción Judicial del Dpto. Guaira / Corte Suprema de Justicia",
       "estado": "Adjudicada",
-      "categoria": "Bienes - Productos quimicos incluyendo los bio-quimicos y gases industriales",
+      "categoria": "Bienes - Equipos Accesorios y Suministros de Oficina",
       "fecha_publicacion": "2026-06-23",
       "fecha_apertura_ofertas": "2026-07-06",
       "modalidad": "Menor cuantía nacional",
@@ -142238,7 +142244,7 @@
       "estado": "En Convocatoria (Abierta)",
       "categoria": "Bienes - Servicios de Produccion, Fabricacion Industrial y Mantenimientos de maquinarias",
       "fecha_publicacion": "2026-09-26",
-      "fecha_apertura_ofertas": "2026-12-29",
+      "fecha_apertura_ofertas": "2027-01-07",
       "modalidad": "Licitación Pública Nacional",
       "cantidad_adjudicaciones": 0,
       "cantidad_contratos": 0,
@@ -170897,6 +170903,40 @@
       "cantidad_contratos": 0,
       "proveedores_adjudicados": "",
       "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1e28be-2c69-6b5e-9d91-358aab6a6fbb.html",
+      "award_ids": []
+    },
+    "ocds-03ad3f-495523-1": {
+      "ocid": "ocds-03ad3f-495523-1",
+      "id_llamado": "495523",
+      "tender_id_completo": "1f1f5a3c-4464-66fe-a148-2d5e78f0d86e",
+      "nombre_licitacion": "ADQUISICION DE ALIMENTOS VARIOS PARA ANIMALES DEL JBZA - CONTRATO ABIERTO - AD REFERÉNDUM",
+      "convocante": "Municipalidad de Asunción",
+      "estado": "En Convocatoria (Abierta)",
+      "categoria": "Bienes - Alimentos Bebidas y Tabaco",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_apertura_ofertas": "2027-01-14",
+      "modalidad": "Menor cuantía nacional",
+      "cantidad_adjudicaciones": 0,
+      "cantidad_contratos": 0,
+      "proveedores_adjudicados": "",
+      "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1f5a3c-4464-66fe-a148-2d5e78f0d86e.html",
+      "award_ids": []
+    },
+    "ocds-03ad3f-495256-1": {
+      "ocid": "ocds-03ad3f-495256-1",
+      "id_llamado": "495256",
+      "tender_id_completo": "1f1f7c08-8c00-6290-8897-1740d9fdfcc1",
+      "nombre_licitacion": "PROVISIÓN DE PASAJES AÉREOS Y SERVICIOS CONEXOS - CONTRATO ABIERTO – PLURIANUAL – AD REFERÉNDUM",
+      "convocante": "Corte Suprema de Justicia (CSJ)",
+      "estado": "En Convocatoria (Abierta)",
+      "categoria": "Servicios - Servicios de Transporte Almacenaje y Correo",
+      "fecha_publicacion": "2026-12-29",
+      "fecha_apertura_ofertas": "2027-01-08",
+      "modalidad": "Menor cuantía nacional",
+      "cantidad_adjudicaciones": 0,
+      "cantidad_contratos": 0,
+      "proveedores_adjudicados": "",
+      "link": "https://www.contrataciones.gov.py/licitaciones/convocatoria/1f1f7c08-8c00-6290-8897-1740d9fdfcc1.html",
       "award_ids": []
     }
   }
